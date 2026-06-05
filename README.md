@@ -47,12 +47,12 @@ Dataset includes:
 ---
 
 # Tools & Technologies Used
+- Jupyter Notebook
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
-- Jupyter Notebook
 
 ---
 
